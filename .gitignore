@@ -1,0 +1,5 @@
+.claude/
+.build/
+Caffeinate.app/
+*.o
+*.d
