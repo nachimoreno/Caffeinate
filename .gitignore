@@ -3,3 +3,4 @@
 Caffeinate.app/
 *.o
 *.d
+.vscode/
